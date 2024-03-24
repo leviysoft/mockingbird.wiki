@@ -7,7 +7,7 @@ To run mockingbird in any variant on your personal machine, you'll need a runnin
 ### Running mockignbird on JVM
 
 Follow the following steps:
-1. Install JDK 17. JDK vendor doesn't matter, you can use your preferred distribution.
+1. Install JDK 21. JDK vendor doesn't matter, you can use your preferred distribution.
 2. Download frontend artifacts from one of the latest [workflow runs](https://github.com/Tinkoff/mockingbird/actions)
 3. Create `/dist/out` directory in `/frontend` directory and unpack artifact archive into it
 4. Create `local.conf` file in `/backend/mockingbird/src/main/resources` (this path is already git-ignored). Here is a minimal example of configuration file:
